@@ -1,10 +1,15 @@
 article {
     border: 2px solid black;
     padding: 16px;
-    margin: 12px;
     flex: 1;
 }
 
 .kortit {
     display: flex;
+    gap: 12px;
+}
+@media (max-width: 600px) {
+    .kortit {
+        flex-direction: column;
+    }
 }
